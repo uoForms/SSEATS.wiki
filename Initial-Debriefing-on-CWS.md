@@ -28,27 +28,46 @@ Each application is specific to a particular clinical organization and has its o
 
 ### Actor: Care Coordinator (could be Lead Provider or admin acting on behalf of Lead Provider or consultant guiding Lead Provider)
 -Manage group assessments
+
 -Create a Group Patient Assessment for a specific patient and defines team of care providers for that patient 
+
 -Schedule a case conference meeting
+
 -Facilitate a case conference meeting (in person or virtual)
+
 -Display and prepare reports to review the function scoring for a patient
+
 -Fill in the conclusions, action plan for a group assessment
+
 -Finalize (sign) the Group Patient Assessment
+
 -Create Product(?)
 
 ### Actor: Provider
+
 -Creates individual assessment of Patient (multi-select)
+
 -Publishes signed assessments to a group assessment 
+
 -Can add/remove/modify own scores during group assessment
+
 -Can view group assessment at any time including uploading/input scores of others
+
 -Can view time-based tracking and reports for both group and individual assessments
 
+
 ### Actor: Patient
+
 -Uploads individual self-assessment
+
 -Can view signed group assessment
 
 ### Actor: Administrator
+
 -Secure Hosting: Databases, Users and Security controls
+
 -Exports and analytics
+
 -Application creating, configuration and deployment
+
 -View Audit Trail
