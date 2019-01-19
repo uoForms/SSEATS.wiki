@@ -1,1 +1,3 @@
 Welcome to the CWS wiki!
+
+[Initial Debriefing information on CWS](https://github.com/ChrisSavoie16/CWS/wiki/Initial-Debriefing-on-CWS)
