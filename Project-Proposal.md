@@ -10,7 +10,9 @@ David Bonsant
 
 We are all sharing the roles and alternating the role of team leader.
 
-## Objectives: 
+## Objectives:
+
+The main objective is to create a web application to help keep track of a patient's recovery progress.
 
 ## Expected Architecture
 
