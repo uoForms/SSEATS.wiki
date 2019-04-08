@@ -7,3 +7,4 @@
 [Meeting Notes](https://github.com/ChrisSavoie16/CWS/wiki/Meeting-Notes)
 1. [Meeting Notes for the 24th of January](https://github.com/ChrisSavoie16/CWS/wiki/Meeting-Notes-for-24th-January-2019)
 2. [Meeting Notes for 31st of January](https://github.com/ChrisSavoie16/SSEATS/wiki/Meeting-Notes-for-31st-of-January-2019)
+3.[Meeting Notes for 7th of February](https://github.com/ChrisSavoie16/SSEATS/wiki/Meeting-Notes-7th-of-February-2019)
