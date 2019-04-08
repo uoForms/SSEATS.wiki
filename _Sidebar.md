@@ -9,3 +9,4 @@
 2. [Meeting Notes for 31st of January](https://github.com/ChrisSavoie16/SSEATS/wiki/Meeting-Notes-for-31st-of-January-2019)
 3. [Meeting Notes for 7th of February](https://github.com/ChrisSavoie16/SSEATS/wiki/Meeting-Notes-7th-of-February-2019)
 4. [Meeting Notes for 14th of February](https://github.com/ChrisSavoie16/SSEATS/wiki/Meeting-Notes-for-14th-of-February-2019)
+5. [Meeting Notes for 28th of February](https://github.com/ChrisSavoie16/SSEATS/wiki/Meeting-Notes-for-the-28th-of-February)
